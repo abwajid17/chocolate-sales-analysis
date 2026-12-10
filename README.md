@@ -1,17 +1,8 @@
-# 🍫 Chocolate Sales Analysis | MySQL + Power BI
+# 🍫 Chocolate Sales Analysis (MySQL)
 
-End-to-end analysis of a chocolate retail chain: 498,500 orders, 6 countries, 100 stores and 200 products (Jan 2023 to Dec 2024). **MySQL** is used for the data audit and 12 business questions, and **Power BI** turns the findings into an interactive dashboard with insights and recommendations.
+End-to-end SQL analysis of a chocolate retail chain: 498,500 orders, 6 countries, 100 stores and 200 products (Jan 2023 to Dec 2024). The project covers data audit, 12 business questions, insights and recommendations.
 
-**Tools:** MySQL (CTEs, window functions, joins, CASE logic, date functions) · Power BI (Power Query, data modeling, DAX, dashboards)
-
-**Dashboard:** [ADD LINK or screenshot after publishing]
-
-### Project workflow
-
-1. **Data audit and cleaning (MySQL):** check duplicates, missing values, ranges and invalid values; convert date columns; add `day_name`.
-2. **Business analysis (MySQL):** answer 12 business questions on KPIs, discounts, products, growth, stores, geography and customers.
-3. **Dashboard (Power BI):** model the five tables and visualise the key metrics.
-4. **Insights and recommendations:** summarise what the data says and what the business should do.
+**Tools:** MySQL (CTEs, window functions, joins, CASE logic, date functions)
 
 ---
 
@@ -22,11 +13,11 @@ End-to-end analysis of a chocolate retail chain: 498,500 orders, 6 countries, 10
 3. [Business Objective](#3-business-objective)
 4. [Data Dictionary](#4-data-dictionary)
 5. [Data Audit and Quality Findings](#5-data-audit-and-quality-findings)
-6. [Business Questions Solved (SQL)](#6-business-questions-solved-sql)
-7. [Power BI Dashboard](#7-power-bi-dashboard)
-8. [Insights](#8-insights)
-9. [Recommendations](#9-recommendations)
-10. [Limitations](#10-limitations)
+6. [Business Questions Solved](#6-business-questions-solved)
+7. [Insights](#7-insights)
+8. [Recommendations](#8-recommendations)
+9. [Limitations](#9-limitations)
+10. [How to Run](#10-how-to-run)
 
 ---
 
@@ -159,7 +150,7 @@ The audit section of `chocolate_sales.sql` checks row counts, duplicates, missin
 
 ---
 
-## 6. Business Questions Solved (SQL)
+## 6. Business Questions Solved
 
 | # | Business question | SQL techniques |
 |---|---|---|
@@ -178,44 +169,7 @@ The audit section of `chocolate_sales.sql` checks row counts, duplicates, missin
 
 ---
 
-## 7. Power BI Dashboard
-
-> 🚧 **Update this section after you finish the dashboard.** Replace everything in [square brackets] and edit the pages to match what you actually built.
-
-![Dashboard overview](images/dashboard_overview.png)
-
-**Data source:** the same five tables used in SQL (`sales`, `customers`, `products`, `stores`, `calendar`) [confirm whether you loaded the same 498,500 / 49,000-row sample].
-
-**Data model:** star schema with `sales` as the fact table and four dimension tables.
-
-| Relationship | Type |
-|---|---|
-| `products[product_id]` → `sales[product_id]` | One to many |
-| `stores[store_id]` → `sales[store_id]` | One to many |
-| `customers[customer_id]` → `sales[customer_id]` | One to many |
-| `calendar[date]` → `sales[order_date]` | One to many |
-
-**Dashboard pages** [edit to match your final report]
-
-| Page | What it shows | Related SQL question |
-|---|---|---|
-| Executive Overview | Revenue, cost, profit, margin, orders, AOV, monthly trend and YoY growth | Q1, Q4 |
-| Product and Discount Analysis | Discount tiers, category and brand performance, Pareto view | Q2, Q3, Q7 |
-| Store and Geography | Store format and country performance, top stores | Q8, Q9 |
-| Customer Analysis | Loyalty vs non-members, age and gender, RFM segments | Q10, Q11, Q12 |
-
-**Key DAX measures** [add the measures you create]
-
-```DAX
-Total Revenue = SUM(sales[revenue])
-Total Profit  = SUM(sales[profit])
-Profit Margin % = DIVIDE([Total Profit], [Total Revenue])
-AOV = DIVIDE([Total Revenue], DISTINCTCOUNT(sales[order_id]))
-```
-
----
-
-## 8. Insights
+## 7. Insights
 
 ### Headline findings
 
@@ -339,7 +293,7 @@ Members do not buy more often, spend more or receive better discounts. The loyal
 
 ---
 
-## 9. Recommendations
+## 8. Recommendations
 
 | Priority | Recommendation | Evidence | KPI to track |
 |---|---|---|---|
@@ -353,7 +307,7 @@ Members do not buy more often, spend more or receive better discounts. The loyal
 
 ---
 
-## 10. Limitations
+## 9. Limitations
 
 - Results rest on a 49.9% sample of the sales file (the first 498,500 rows) and 98% of customers, so totals are about half of the full dataset.
 - The data is unusually uniform (40% margin everywhere, identical loyalty and non-loyalty behaviour), which is typical of simulated data. "No difference between groups" is a valid finding here, but real data would likely show more variation.
@@ -362,15 +316,11 @@ Members do not buy more often, spend more or receive better discounts. The loyal
 
 ---
 
-
-
-**To reproduce the SQL analysis**
+## 10. How to Run
 
 1. Install MySQL and create the database: `CREATE DATABASE chocolate_sales;`
 2. Import `sales.csv`, `customers.csv`, `products.csv`, `stores.csv` and `calendar.csv` into tables with the same names (for example with MySQL Workbench's Table Data Import Wizard).
 3. Run `chocolate_sales.sql` from top to bottom. It converts date columns, adds `day_name` to `calendar`, runs the data audit, then answers Q1 to Q12.
-
-**To open the dashboard:** download the `.pbix` file from the `powerbi` folder and open it in Power BI Desktop [add after you build it].
 
 > Note: this analysis used 498,500 sales rows and 49,000 customer rows. Importing the full files will give larger totals.
 
@@ -380,3 +330,4 @@ Members do not buy more often, spend more or receive better discounts. The loyal
 
 **Abdul Wajid**, aspiring Data Analyst
 GitHub: [@abwajid17](https://github.com/abwajid17)
+
