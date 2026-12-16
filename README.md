@@ -27,8 +27,11 @@ A chocolate retailer sells through airport, mall, online and retail stores in si
 
 ## Tools
 
+## Tools
+
 - **MySQL:** joins, CTEs, window functions, views
 - **Power BI:** data modelling, DAX, interactive dashboard
+- **AI assistance:** used to choose dashboard visuals, check DAX measures and review SQL queries, and help with documentation
 
 ## Data Audit and Cleaning
 
