@@ -43,13 +43,16 @@ A chocolate retailer sells through airport, mall, online and retail stores in si
 
 
 ### Product and Discount Analysis
-![Product and Discount Analysis](images/product_discount.png)
+![Product and Discount Analysis]<img width="1205" height="677" alt="image" src="https://github.com/user-attachments/assets/a9e71d70-f974-4129-8717-bca334dfe3a5" />
+
 
 ### Stores and Geography
-![Stores and Geography](images/stores_geography.png)
+![Stores and Geography]<img width="1202" height="677" alt="image" src="https://github.com/user-attachments/assets/e4088056-035d-47d5-96a8-3801fabefd40" />
+
 
 ### Customers and RFM
-![Customers and RFM](images/customers_rfm.png)
+![Customers and RFM]<img width="1206" height="676" alt="image" src="https://github.com/user-attachments/assets/8988ffed-7c10-45a0-96ec-7ea5a76ae930" />
+
 
 ## Key Metrics
 
