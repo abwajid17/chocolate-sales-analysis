@@ -39,7 +39,8 @@ A chocolate retailer sells through airport, mall, online and retail stores in si
 ## Dashboard
 
 ### Executive Overview
-![Executive Overview](images/executive_overview.png)
+![Executive Overview]<img width="1198" height="683" alt="image" src="https://github.com/user-attachments/assets/2e438029-3769-45f4-8050-362f1821a7cd" />
+
 
 ### Product and Discount Analysis
 ![Product and Discount Analysis](images/product_discount.png)
