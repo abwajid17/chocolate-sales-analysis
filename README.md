@@ -39,19 +39,19 @@ A chocolate retailer sells through airport, mall, online and retail stores in si
 ## Dashboard
 
 ### Executive Overview
-![Executive Overview]<img width="1198" height="683" alt="image" src="https://github.com/user-attachments/assets/2e438029-3769-45f4-8050-362f1821a7cd" />
+<img width="1198" height="683" alt="image" src="https://github.com/user-attachments/assets/2e438029-3769-45f4-8050-362f1821a7cd" />
 
 
 ### Product and Discount Analysis
-![Product and Discount Analysis]<img width="1205" height="677" alt="image" src="https://github.com/user-attachments/assets/a9e71d70-f974-4129-8717-bca334dfe3a5" />
+<img width="1205" height="677" alt="image" src="https://github.com/user-attachments/assets/a9e71d70-f974-4129-8717-bca334dfe3a5" />
 
 
 ### Stores and Geography
-![Stores and Geography]<img width="1202" height="677" alt="image" src="https://github.com/user-attachments/assets/e4088056-035d-47d5-96a8-3801fabefd40" />
+<img width="1202" height="677" alt="image" src="https://github.com/user-attachments/assets/e4088056-035d-47d5-96a8-3801fabefd40" />
 
 
 ### Customers and RFM
-![Customers and RFM]<img width="1206" height="676" alt="image" src="https://github.com/user-attachments/assets/8988ffed-7c10-45a0-96ec-7ea5a76ae930" />
+<img width="1206" height="676" alt="image" src="https://github.com/user-attachments/assets/8988ffed-7c10-45a0-96ec-7ea5a76ae930" />
 
 
 ## Key Metrics
